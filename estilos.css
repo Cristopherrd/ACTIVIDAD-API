@@ -1,0 +1,9 @@
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #eef3f1; color: #17302a; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+button { font: inherit; padding: 10px 16px; margin: 0 8px 8px 0; border: 2px solid #146c54; border-radius: 6px; background: #146c54; color: white; cursor: pointer; }
+button.secundario { background: white; color: #146c54; }
+#mensaje.error { color: #a4231b; font-weight: bold; }
+ul { list-style: none; padding: 0; }
+li { background: white; border-left: 5px solid #146c54; padding: 12px 16px; margin-bottom: 10px; }
+li h2 { font-size: 1.05rem; margin: 0 0 4px; }
+li p { margin: 0; }
